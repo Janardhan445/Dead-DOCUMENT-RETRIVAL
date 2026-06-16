@@ -1,0 +1,17 @@
+{
+  "name": "dead-document-translator",
+  "version": "1.0.0",
+  "description": "Scanned handwritten document translator using Gemini Vision API",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run start --prefix server\"",
+    "start:server": "npm run start --prefix server",
+    "start:client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
